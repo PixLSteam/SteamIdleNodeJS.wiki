@@ -1,4 +1,4 @@
 **_WIP_**
 
-#Basics
+# Basics
 1. Create a file called "idleset.json"
