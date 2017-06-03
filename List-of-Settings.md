@@ -1,4 +1,4 @@
-# General
+# Global Settings
 * `autologin` (`boolean`, default `true`): Set to true if you want to login to all registered accounts at startup
 * `cmd` (`boolean`, default `true`): Whether to display a command line after logging into all accounts (only valid if `autologin`== `true`)
 * `tick_delay` (`number`, default `10`): Time to wait between ticks (in seconds)
@@ -38,3 +38,5 @@
 * `alias_casesensitive` (`boolean`, default `false`): Whether to use case-sensitive comparison while resolving alias
 * `namechange_instant` (`boolean`, default `true`): Whether to instantly change your name when using the `names` command
 * `mckay_anonstats_optout` (`boolean`, default `false`): Whether to opt out of [DoctorMcKay](https://github.com/DoctorMcKay/)'s [anonymous module usage reporter](https://github.com/DoctorMcKay/node-stats-reporter)
+
+# Account settings
