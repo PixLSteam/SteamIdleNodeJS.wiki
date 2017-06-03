@@ -18,3 +18,23 @@
     - 0: Print the profile link
     - 1: Print the message link
     - 2: Print the message link if the request was accepted
+* `display_time` (`boolean`, default `false`): ?
+* `afkmsg_suppress_time` (`number`, default `300`): The amount of time for which to disable sending afk messages after a message was sent from another session (in seconds)
+* `singleFriendAccept` (`boolean`, default `true`): Whether to only accept 1 friend per cycle
+* `friendSaveFile` (`string`, default `"./autofriend.json"`): Where to save friend requests
+* `cardIdleMultiHours` (`boolean`, default `false`): Whether to idle multiple games up to 2H
+* `cardIdleReachCardTimeFirst` (`boolean`, default `false`): Whether to idle all games up to 2H before trying to get cards
+* `maxGames` (`number`, default `30`): The maximum amount of games to idle simultaneously
+* `cardCheckDelay` (`number`, default `300`): The delay between card drop checks (in seconds)
+* `cardCheckFailDelay` (`number`, default `10`): How much to delay the next card check if the last one failed (in seconds)
+* `cardCheckMinDelay` (`number`, default `60`): The minimum amount of time between card checks (in seconds)
+* `cardsWebLogOnEveryTime` (`boolean`, default `true`): Whether to log onto steamcommunity.com on every card check (setting this to false might break card idling when logging into the account on another session)
+* `afk_blacklist` (`Array`, default `[]`): An array of steamid64s the bot shouldn't send afk messages to
+* `cardCheckTimeout` (`number`, default `60`): The amount of time to wait for a request to finish until aborting it (in seconds)
+* `steamcmd_autoauth` (`boolean`, default `true`): Whether to automatically allow other steam accounts running on this bot to control it via steam chat
+* `cardIdleNoOwnershipCheck` (`boolean`, default `false`): Whether to skip the ownership check when idling cards
+* `enableAdvancedAccountSelection` (`boolean`, default `true`): Whether to use advanced account selection
+* `alias_enable` (`boolean`, default `true`): Whether to enable the alias feature
+* `alias_casesensitive` (`boolean`, default `false`): Whether to use case-sensitive comparison while resolving alias
+* `namechange_instant` (`boolean`, default `true`): Whether to instantly change your name when using the `names` command
+* `mckay_anonstats_optout` (`boolean`, default `false`): Whether to opt out of [DoctorMcKay](https://github.com/DoctorMcKay/)'s [anonymous module usage reporter](https://github.com/DoctorMcKay/node-stats-reporter)
